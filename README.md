@@ -2,6 +2,10 @@
 
 Static one-page sales site for ExamPress.
 
+Published URL: `https://malikmuneeb37.github.io/exampress-sales/`
+
+Public repo: `https://github.com/malikmuneeb37/exampress-sales`
+
 ## Files
 
 - `index.html`: full sales page
