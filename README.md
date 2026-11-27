@@ -37,6 +37,7 @@ For Netlify/Vercel:
 ## Before sharing
 
 - Confirm the live demo URL still works.
+- Confirm the guided demo steps still match the demo dashboard.
 - Confirm GitHub Issues are enabled.
 - Do not post payment details or private data in public issues.
 - Keep the source ZIP private.

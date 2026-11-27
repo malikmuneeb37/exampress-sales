@@ -73,6 +73,22 @@
             Your browser does not support the video tag.
           </video>
         </div>
+        <div class="walkthrough">
+          <div class="walkthrough-heading">
+            <p class="eyebrow">3-minute guided demo</p>
+            <h3>What to click inside the live app</h3>
+            <p class="muted">Use the admin account for steps 1–5. Then log in as student for step 6.</p>
+          </div>
+          <ol class="demo-steps">
+            <li><strong>Open the admin dashboard</strong><span>Sign in with <code>demo</code> / <code>demopass123</code>. The dashboard shows users, exams, results, and analytics.</span></li>
+            <li><strong>Inspect the question bank</strong><span>Open the question bank to see MCQ and written questions, difficulty, marks, lessons, and explanations.</span></li>
+            <li><strong>Open an exam</strong><span>Review a seeded exam, its sections, scheduling controls, paper preview, and retake settings.</span></li>
+            <li><strong>Check results</strong><span>Open a result to see auto-grading, marks, rank, pass/fail, feedback, and the downloadable result card.</span></li>
+            <li><strong>Review analytics</strong><span>Check subject-wise performance and pass/fail trends to see what an academy would report to students.</span></li>
+            <li><strong>Switch to the student view</strong><span>Log out and sign in with <code>student</code> / <code>studentpass123</code> to verify the student dashboard and result view.</span></li>
+          </ol>
+          <p class="walkthrough-note">Professor account: <code>professor</code> / <code>profpass123</code>. Demo accounts skip OTP so you can enter immediately.</p>
+        </div>
       </div>
     </section>
 
@@ -152,9 +168,15 @@
         </div>
         <div class="faq-list">
           <details><summary>Is this hosted software or source code?</summary><p>It is private-source code that you deploy on your own hosting. The live demo is for verification only.</p></details>
+          <details><summary>What is included in the ZIP?</summary><p>Clean Django source, <code>.env.example</code>, commercial license, buyer start guide, and deployment guide. Secrets, local database files, logs, and seller-only files are excluded.</p></details>
+          <details><summary>What should I test first in the demo?</summary><p>Use the 3-minute guided demo above. It walks through the admin dashboard, question bank, exam setup, results, analytics, and student view.</p></details>
+          <details><summary>Do the demo accounts need OTP?</summary><p>No. The seeded demo accounts skip OTP so you can enter immediately with the credentials shown above.</p></details>
           <details><summary>Can I resell it?</summary><p>Not with the Starter license. White-label resale requires the Agency license and is limited to the agreed deployment count.</p></details>
+          <details><summary>Can I use my own domain and branding?</summary><p>Yes. The deployment guide covers environment settings. Professional includes branding setup and Agency includes white-label branding help.</p></details>
+          <details><summary>Do I need Docker or Render?</summary><p>No. Local setup uses standard Python commands. Docker files are included for teams that want container deployment. You can deploy to any Python-compatible host.</p></details>
           <details><summary>Does it include high-stakes proctoring?</summary><p>No. It includes basic camera snapshots, tab-switch counts, violation tracking, and a live monitor. It is not face recognition or browser lockdown.</p></details>
           <details><summary>Can it scale?</summary><p>Yes, but production scale should use PostgreSQL, proper static/media storage, and a shared cache/session backend.</p></details>
+          <details><summary>What support is included?</summary><p>Starter has no support. Professional includes 30 days of setup support. Agency includes 60 days and priority questions.</p></details>
           <details><summary>How do I buy?</summary><p>Use the Enquire button to open a GitHub issue with your package choice and GitHub username. Do not post payment details publicly. Payment details are shared privately after confirmation, and the clean ZIP is sent after payment.</p></details>
         </div>
       </div>
